@@ -16,7 +16,7 @@ def get_off_by_date(db, tanggal):
     return {
         "tanggal": tanggal,
         "total_off": len(data_off),
-        "stations_off": [row.name_station for row in data_off],
+        "stations_off": [(row.name_station, row.id_station) for row in data_off],
         # "detail": [
         #     {
         #         "id_station": row.id_station,
